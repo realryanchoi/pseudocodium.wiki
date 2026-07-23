@@ -38,8 +38,8 @@ Press <kbd>F5</kbd> to launch an Extension Development Host with the extension l
 
 - Single-quoted strings are treated as plain text, both by the grammar and before *custom* keyword matching (`cleanText` only handles `"..."`). This is deliberate: treating every `'` as a string delimiter would break on apostrophes in prose-style pseudocode (e.g. `Is the user's input valid?`), which APS145 decision questions and `DISPLAY` text are full of. Use double quotes for string literals.
 - `do`/`end` blocks are not auto-closed — this previously misfired inside identifiers like `doSomething`. Use the `*do` snippets (`ifdo`, `functiondo`, …) to scaffold them. Bracket matching and auto-indentation for `do`/`end` still work.
-- `flowchart.rules` (data-driven flowchart parsing without binding to a shipped parser) is defined in the standard schema but not yet consumed by any parser — see [Creating a Standard](Creating-a-Standard#field-reference) and [TODO.md](https://github.com/realryanchoi/pseudocodium/blob/main/TODO.md).
+- `flowchart.rules` (data-driven flowchart parsing without binding to a shipped parser) is defined in the standard schema but not yet consumed by any parser — see [Creating a Standard](Creating-a-Standard#field-reference) and the [Issues](https://github.com/realryanchoi/pseudocodium/issues) tracker.
 
 ## Roadmap & contributing
 
-Planned work, priorities, and the maintainer-only release steps (Visual Studio Marketplace publishing) live in **[TODO.md](https://github.com/realryanchoi/pseudocodium/blob/main/TODO.md)** — a single prioritized list, with a "Cut" section recording what was deliberately left out.
+Planned work and priorities are tracked in [Issues](https://github.com/realryanchoi/pseudocodium/issues) and the [Projects board](https://github.com/realryanchoi/pseudocodium/projects), not a static file — open an issue for anything you'd like to see.

@@ -17,5 +17,5 @@ This wiki is the deep-dive reference. For the pitch — what pseudocode and flow
 ## Elsewhere
 
 - [CHANGELOG.md](https://github.com/realryanchoi/pseudocodium/blob/main/CHANGELOG.md) — release history
-- [TODO.md](https://github.com/realryanchoi/pseudocodium/blob/main/TODO.md) — what's planned, and what was deliberately cut
+- [Issues](https://github.com/realryanchoi/pseudocodium/issues) and the [Projects board](https://github.com/realryanchoi/pseudocodium/projects) — what's planned
 - [Open VSX listing](https://open-vsx.org/extension/realryanchoi/pseudocodium)

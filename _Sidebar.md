@@ -10,4 +10,4 @@
 
 ---
 
-[CHANGELOG](https://github.com/realryanchoi/pseudocodium/blob/main/CHANGELOG.md) · [TODO](https://github.com/realryanchoi/pseudocodium/blob/main/TODO.md)
+[CHANGELOG](https://github.com/realryanchoi/pseudocodium/blob/main/CHANGELOG.md) · [Issues](https://github.com/realryanchoi/pseudocodium/issues) · [Projects](https://github.com/realryanchoi/pseudocodium/projects)

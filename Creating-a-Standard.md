@@ -45,7 +45,7 @@ See [Pseudocode Standards](Pseudocode-Standards) for the resolution order (bundl
 | `flowchart` | object | How the standard produces flowcharts. Omit entirely for a highlighting-only standard (no Preview Flowchart output). |
 | `flowchart.parser` | string | Bind to a shipped parser by name: `"aps145"` or `"default"`. This is the only way to select a flowchart parser today. |
 
-> **`flowchart.rules`** (data-driven, regex-based flowchart rules without binding to a shipped parser) is part of the forward-looking schema, but the parser that consumes it hasn't shipped yet — a standard can carry a `rules` block, but only `flowchart.parser` actually produces a flowchart today. Track progress in [TODO.md](https://github.com/realryanchoi/pseudocodium/blob/main/TODO.md).
+> **`flowchart.rules`** (data-driven, regex-based flowchart rules without binding to a shipped parser) is part of the forward-looking schema, but the parser that consumes it hasn't shipped yet — a standard can carry a `rules` block, but only `flowchart.parser` actually produces a flowchart today. Track progress in [Issues](https://github.com/realryanchoi/pseudocodium/issues).
 
 Malformed or unreadable standard files are skipped silently (loading never throws) — if your new standard doesn't seem to apply, check the JSON is valid and that `flowchart.parser` (if present) is spelled `"aps145"` or `"default"`.
 
