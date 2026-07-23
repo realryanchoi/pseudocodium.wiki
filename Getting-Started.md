@@ -1,11 +1,44 @@
-Welcome to the pseudocodium wiki!
+# Getting Started
 
-This initial project to enable pseudocode syntax highlighting and add my APS145 pseudocode standards turned into a much larger project that will end with implementing mermaid.js and enabling users to generate logic flowcharts from their pseudocode (one-way only for now; for my sanity).
+## Install
 
-I have built multi-grammar support for different pseudocode standards by adding a few lines to the top of your .pseudo files (file header lines). But if you are coming from the original repo, your .pseudo files will still work as if nothing is specified it will default to the standards you know.
+Install **Pseudocodium** from [Open VSX](https://open-vsx.org/extension/realryanchoi/pseudocodium) (used by VSCodium and most non-Microsoft VS Code builds) or the Visual Studio Marketplace (VS Code proper).
 
-I am currently implementing my APS145 pseudocode standards.
+## Your first file
 
-For the mermaid.js feature branch, these are the links and resources I will be looking at:
-https://marketplace.visualstudio.com/items?itemName=bierner.markdown-mermaid
-https://marketplace.visualstudio.com/items?itemName=bpruitt-goddard.mermaid-markdown-syntax-highlighting
+Create a file ending in `.pseudo`. Every dialect shares this one extension — a `@<name>` directive on the first line picks which one applies:
+
+```
+@default
+
+function grade(score) do
+    if score >= 90 do
+        return "A"
+    else
+        return "B or lower"
+    end
+end
+```
+
+No directive → the `@default` (generic C-style) dialect. See [Pseudocode Standards](Pseudocode-Standards) for the other built-ins (`@aps145`, `@generic`) and how to write your own.
+
+**Prerequisite for keyword colouring:** `editor.semanticHighlighting.enabled` must be `true` (this is VS Code's default — nothing to change unless you've turned it off). Comments, strings, numbers, and the `@directive` line itself always highlight regardless of this setting.
+
+## Snippets
+
+Type a trigger and press <kbd>Tab</kbd> — `ifdo`, `whiledo`, `functiondo`, `classdo`, and more. See [Language Reference](Language-Reference) for the full table, including the APS145-specific snippets (`apsif`, `apsdeclare`, `apsdocblock`, …).
+
+## Preview the flowchart
+
+With a `.pseudo` file open, run **Pseudocodium: Preview Flowchart** from the Command Palette (<kbd>Ctrl/Cmd+Shift+P</kbd>), or click the flowchart icon in the editor title bar. A side panel opens showing:
+
+- one flowchart per function, in source order
+- a data-structures section, if the file declares any (APS145-style definitions)
+
+Keep editing — the preview **updates live** (debounced) as you type, no re-running the command. Rendering is fully offline; Mermaid.js ships with the extension. See [Flowchart Generation](Flowchart-Generation) for what each shape means and how APS145's textbook conventions map onto it.
+
+## Next steps
+
+- Writing pseudocode for a specific course or house style? See [Pseudocode Standards](Pseudocode-Standards).
+- Your course's notation isn't one of the built-ins? See [Creating a Standard](Creating-a-Standard) — it's a JSON file, no forking required.
+- Want to change how the extension itself behaves? See [Architecture](Architecture) and [Development](Development).
